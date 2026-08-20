@@ -1,0 +1,10 @@
+opencv-python
+mediapipe
+numpy
+pandas
+streamlit
+ultralytics
+plotly
+supabase
+flask
+

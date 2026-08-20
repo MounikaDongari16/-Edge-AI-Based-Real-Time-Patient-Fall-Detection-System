@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fall Detection — Sign In</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #080c14;
+      font-family: 'Inter', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .card {
+      background: linear-gradient(145deg, #0d1117, #111827);
+      border: 1px solid #1c2333;
+      border-radius: 12px;
+      padding: 24px 24px;
+      width: 300px;
+    }
+
+    .logo {
+      text-align: center;
+      font-size: 1.4rem;
+      margin-bottom: 4px;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 1.1rem;
+      font-weight: 800;
+      background: linear-gradient(90deg, #4c9fff, #a78bfa);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 3px;
+    }
+
+    .sub {
+      text-align: center;
+      color: #4b5563;
+      font-size: 0.68rem;
+      margin-bottom: 16px;
+    }
+
+    label {
+      display: block;
+      font-size: 0.6rem;
+      font-weight: 700;
+      color: #6b7280;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-top: 10px;
+      margin-bottom: 4px;
+    }
+
+    input {
+      width: 100%;
+      background: #0a0f1a;
+      border: 1px solid #1c2333;
+      border-radius: 6px;
+      padding: 7px 9px;
+      color: #e5e7eb;
+      font-size: 0.72rem;
+      font-family: inherit;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    input:focus {
+      border-color: #4c9fff;
+    }
+
+    .btn {
+      display: block;
+      width: 100%;
+      margin-top: 14px;
+      padding: 8px;
+      background: linear-gradient(135deg, #4c9fff, #7c3aed);
+      border: none;
+      border-radius: 6px;
+      color: #fff;
+      font-size: 0.76rem;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+      transition: opacity 0.2s;
+    }
+
+    .btn:hover {
+      opacity: 0.85;
+    }
+
+    .error {
+      background: rgba(255, 76, 76, 0.1);
+      border: 1px solid rgba(255, 76, 76, 0.3);
+      border-radius: 6px;
+      padding: 8px 10px;
+      color: #ff7c7c;
+      font-size: 0.7rem;
+      margin-top: 10px;
+    }
+
+    .link {
+      text-align: center;
+      margin-top: 14px;
+    }
+
+    .link a {
+      color: #4c9fff;
+      font-size: 0.7rem;
+      text-decoration: none;
+    }
+
+    .link a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <div class="logo">🏥</div>
+    <h1>Fall Detection</h1>
+    <p class="sub">Sign in to access the monitoring dashboard</p>
+    {% if error %}<div class="error">❌ {{ error }}</div>{% endif %}
+    <form method="POST">
+      <label>Gmail</label>
+      <input type="email" name="email" placeholder="you@gmail.com" required autofocus>
+      <label>Password</label>
+      <input type="password" name="password" placeholder="••••••••" autocomplete="current-password" required>
+      <button type="submit" class="btn">Sign In</button>
+    </form>
+    <div class="link"><a href="/signup">Don't have an account? Sign Up</a></div>
+  </div>
+</body>
+
+</html>
