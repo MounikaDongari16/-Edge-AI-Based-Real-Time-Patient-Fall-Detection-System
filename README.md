@@ -1,4 +1,3 @@
-so i want to push 
 
 This system uses MediaPipe Pose and OpenCV to detect patient falls in real-time using a standard webcam. All processing is done locally to ensure privacy compliance.
 
